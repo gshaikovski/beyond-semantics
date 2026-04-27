@@ -1,0 +1,18 @@
+{
+  "effective_train_batch_size": 16,
+  "effective_eval_batch_size": 16,
+  "warmup_steps": 100,
+  "weight_decay": 0.15276279,
+  "learning_rate": 0.000227584,
+  "logging_steps": 1000,
+  "save_steps": 5000,
+  "eval_strategy": "steps",
+  "eval_steps": 5000,
+  "load_best_model_at_end": true,
+  "save_total_limit": null,
+  "gradient_accumulation_steps": 1,
+  "num_train_epochs": 5,
+  "train_seed": 42,
+  "init_seed": 42,
+  "data_set": "maze_wilson_astar_seed_multiple"
+}
