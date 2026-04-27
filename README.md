@@ -200,15 +200,16 @@ To watch progress, launch the optuna-dashboard in a tmux session:
 ## Citation
 
 ```bibtex
-@misc{stechly2025beyondsemantics,
-  title  = {Beyond Semantics: The Unreasonable Effectiveness of Reasonless Intermediate Tokens},
-  author = {Stechly, Kaya and Valmeekam, Karthik and Gundawar, Atharva and Palod, Vardhan and Kambhampati, Subbarao},
-  year   = {2025},
-  url    = {https://yochan-lab.github.io/paper_webpages/beyond-sem/}
+@article{valmeekam2025beyond,
+  title   = {Beyond Semantics: The Unreasonable Effectiveness of
+             Reasonless Intermediate Tokens},
+  author  = {Valmeekam, Karthik and Palod, Vardhan and Stechly, Kaya
+             and Gundawar, Atharva and Kambhampati, Subbarao},
+  journal = {Transactions on Machine Learning Research (TMLR)},
+  year    = {2025},
+  url     = {https://arxiv.org/abs/2505.13775}
 }
 ```
-
-(Verify the author list against the project page before publishing.)
 
 ---
 
